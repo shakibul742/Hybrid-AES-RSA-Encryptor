@@ -1,0 +1,15 @@
+# ===== Linux (Kali / Ubuntu / Debian) =====
+sudo apt update
+sudo apt install libcrypto++-dev
+g++ -std=c++17 main.cpp -o hybrid_filecrypt -lcryptopp
+./hybrid_filecrypt
+
+# ===== macOS =====
+brew install cryptopp
+g++ -std=c++17 main.cpp -o hybrid_filecrypt -lcryptopp
+./hybrid_filecrypt
+
+# ===== Windows (MinGW / MSYS2) =====
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cryptopp
+g++ -std=c++17 main.cpp -o hybrid_filecrypt.exe -lcryptopp -lws2_32
+./hybrid_filecrypt.exe
